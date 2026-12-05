@@ -1,0 +1,25 @@
+# Vitaliis Odontologia e Saúde Integrativa
+
+> Clínica odontológica em Tucano-BA. Slogan: "Cuidado por inteiro." Endereço: Av. Padre José Gumercindo dos Santos, próximo ao Hospital, Tucano, Bahia. Agendamento pelo WhatsApp (75) 99209-5128. Instagram: @clinicavitaliis.
+
+## Tratamentos
+- Clínica geral: Dra. Vanessa Dantas, Dr. Cleyton Miranda, Dra. Aíla Andrade, Dra. Fernanda Vitor
+- Tratamento de canal (endodontia): Dr. Gabriel Moura, Dr. Cleyton Miranda
+- Implantes e prótese: Dra. Kaliane Sousa, Dr. Cleyton Miranda
+- Ortodontia: Dr. Leonardo Brandão
+- Facetas em resina: Dra. Aíla Andrade
+- Odontopediatria: Dra. Fernanda Vitor
+- Estética orofacial (bichectomia, lipo de papada, cervicoplastia, platismoplastia): Dra. Bianca Serra
+
+## Equipe (CRO-BA)
+- Dra. Kaliane Sousa, Responsável Técnica, 23728
+- Dra. Bianca Serra, 14816
+- Dr. Leonardo Brandão, 9013
+- Dra. Aíla Andrade, 22159
+- Dra. Fernanda Vitor, 21842
+- Dr. Cleyton Miranda, 26602
+- Dr. Gabriel Moura, 32322
+- Dra. Vanessa Dantas, 24622
+
+## Páginas
+- [Início](https://clinicavitaliis.github.io/)
