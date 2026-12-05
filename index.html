@@ -118,11 +118,11 @@ button.btn{font:inherit;font-weight:500;color:inherit;width:100%;cursor:pointer;
 .seal{position:absolute;inset:0;display:grid;place-items:center;--gold:var(--sand)}
 .ring{position:absolute;inset:0;width:100%;height:100%;fill:var(--mid);font:500 9.2px Jost,sans-serif;letter-spacing:.32em;animation:spin 120s linear infinite,fade 1.2s .9s both}
 .disc{position:relative;width:74%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;overflow:hidden;
-background:radial-gradient(in oklch circle at 32% 26%,light-dark(oklch(49% .068 50),oklch(47% .064 50)),light-dark(oklch(32% .035 44),oklch(26% .028 44)) 72%);
-box-shadow:0 0 0 1px color-mix(in oklch,var(--gold) 70%,transparent),0 0 0 7px light-dark(oklch(97.8% .007 78 / .75),oklch(29% .03 44 / .7)),0 0 0 8px color-mix(in oklch,var(--gold) 45%,transparent),inset 0 1px 0 oklch(100% 0 0 / .14),inset 0 -14px 28px oklch(15% .03 40 / .45),0 26px 44px -22px oklch(25% .05 40 / .55);
+background:radial-gradient(in oklch circle at 32% 26%,light-dark(oklch(63% .05 62),oklch(47% .064 50)),light-dark(oklch(47% .048 52),oklch(26% .028 44)) 78%);
+box-shadow:0 0 0 1px color-mix(in oklch,var(--gold) 70%,transparent),0 0 0 7px light-dark(oklch(97.8% .007 78 / .75),oklch(29% .03 44 / .7)),0 0 0 8px color-mix(in oklch,var(--gold) 45%,transparent),inset 0 1px 0 oklch(100% 0 0 / .14),inset 0 -12px 26px oklch(30% .04 45 / .22),0 22px 40px -22px oklch(35% .05 45 / .35);
 animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
 .disc::after{content:"";position:absolute;inset:-20%;background:linear-gradient(115deg,transparent 40%,oklch(100% 0 0 / .16) 50%,transparent 60%);transform:translateX(-90%);animation:sheen 1.6s 1.7s ease-in-out both}
-.disc .mk{width:58%;height:68%;color:oklch(91% .022 76);animation:grow 1.8s .35s cubic-bezier(.3,.6,.2,1) both}
+.disc .mk{width:58%;height:68%;color:oklch(95% .014 78);animation:grow 1.8s .35s cubic-bezier(.3,.6,.2,1) both}
 @keyframes grow{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(-2% 0 0 0)}}
 @keyframes rise{from{opacity:0;transform:scale(.92)}}
 @keyframes sheen{to{transform:translateX(90%)}}
