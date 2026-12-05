@@ -153,15 +153,17 @@ animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
 </div></section>
 
 <style>
-.idx{margin-top:40px;border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr) minmax(0,1.3fr);gap:8px 32px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.idx{margin-top:40px}
+.row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr) minmax(0,1.3fr);gap:8px 32px;align-items:baseline;padding:22px 24px;border-radius:18px}
+.row.alt{background:color-mix(in oklch,var(--blush) 60%,var(--bg))}
+.row.alt .chip{background:color-mix(in oklch,var(--surf) 70%,transparent)}
 .row h4{font:400 clamp(21px,2.2vw,26px)/1.15 "Playfair Display",Georgia,serif;margin:0}
-.grp{font:500 15px/1 Jost,sans-serif;color:var(--mid);padding:34px 0 12px;border-bottom:1px solid var(--line)}.grp:first-child{padding-top:22px}
+.grp{font:500 15px/1 Jost,sans-serif;color:var(--mid);padding:40px 24px 14px;margin-bottom:4px;border-bottom:1px solid var(--line)}.grp:first-child{padding-top:0}
 .row p{margin:0;color:var(--mid)}
 .row .who{font-size:15px;color:var(--ink);display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}
 .chip{appearance:none;font:inherit;font-size:14px;color:var(--ink);background:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer;min-height:36px}
 .chip:hover{background:var(--blush)}
-@media(max-width:820px){.row{grid-template-columns:minmax(0,1fr)}.row .who{justify-content:flex-start}}
+@media(max-width:820px){.row{grid-template-columns:minmax(0,1fr);padding:20px 16px;border-radius:14px}.grp{padding-inline:16px}.row .who{justify-content:flex-start}}
 </style>
 <section class="band" id="tratamentos" aria-labelledby="tt"><div class="wrap">
 <h2 id="tt">O que cuidamos <em>aqui</em></h2>
@@ -338,7 +340,7 @@ ${p.a==='gestao'?`<a data-ev="whatsapp_direcao" href="${WA+encodeURIComponent('O
 document.getElementById('filt').innerHTML=AREAS.map(([k,l],i)=>`<button class="chip" type="button" data-f="${k}" aria-pressed="${i===0}">${l}</button>`).join('');
 const setF=k=>{document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===k));team_el.querySelectorAll('.pro').forEach(c=>c.hidden=!(k==='todos'||c.dataset.a===k))};
 const byN=Object.fromEntries(team.map(p=>[p.n,p]));
-document.getElementById('idx').innerHTML=tr.map(r=>r.length===1?`<h3 class="grp">${r[0]}</h3>`:`<div class="row"><h4>${r[0]}</h4><p>${r[1]}</p><div class="who">${r[2].map(n=>`<button class="chip" type="button" data-p="${id(n)}">${full(byN[n])}</button>`).join('')}</div></div>`).join('');
+let zi=0;document.getElementById('idx').innerHTML=tr.map(r=>r.length===1?(zi=0,`<h3 class="grp">${r[0]}</h3>`):`<div class="row${zi++%2?' alt':''}"><h4>${r[0]}</h4><p>${r[1]}</p><div class="who">${r[2].map(n=>`<button class="chip" type="button" data-p="${id(n)}">${full(byN[n])}</button>`).join('')}</div></div>`).join('');
 const SV=[];let g='';tr.forEach(r=>{if(r.length===1)g=r[0];else SV.push({n:r[0],d:r[1],w:r[2],g})});
 const GR=['Todas',...new Set(SV.map(x=>x.g))];let cg='Todas';
 const norm=t=>t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
